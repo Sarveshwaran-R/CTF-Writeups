@@ -71,9 +71,7 @@ In Mono Dissect open the `PlayerMovement` class and edit its static field `playe
 
 ### 7. Read the flag
 
-During extraction, sprite fragments of the flag fly together and assemble on screen. The game ships 96 real fragments (80×100 px, a 16×6 grid) mixed with 32 decoys, and the flag is handwritten:
-
-![Assembled flag](assets/extraction-flag.png)
+During extraction, sprite fragments of the flag fly together and assemble on screen. The game ships 96 real fragments (80×100 px, a 16×6 grid) mixed with 32 decoys, and the flag is displayed.
 
 ## Flag
 
